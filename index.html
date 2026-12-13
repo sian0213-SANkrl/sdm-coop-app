@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2563EB" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>서대문 설비 코옵 · 현장 운영 앱 (샘플)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Sticky Header -->
+    <header class="top-header">
+      <div class="brand-wrap">
+        <div class="brand-row">
+          <h1 class="brand-title" id="header-shop-name">[확정 상호]</h1>
+          <span class="badge-pill">샘플 v1</span>
+        </div>
+        <div class="brand-sub" id="header-sub-line">서대문구 3인 + 주변 기사 코옵</div>
+      </div>
+      <button type="button" class="icon-btn" id="btn-open-settings" aria-label="설정 및 백업" title="설정 및 백업">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.04 1.4 1.15.04.01.08.01.11.01H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main class="main-content">
+      <!-- TAB 1: HOME -->
+      <section class="tab-view active" id="view-home" aria-label="홈">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">전체 완료</span>
+            <span class="kpi-val blue" id="kpi-count">0건</span>
+            <span class="kpi-foot" id="kpi-direct-sub">직접 0건</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">기록 매출</span>
+            <span class="kpi-val emerald" id="kpi-revenue">0원</span>
+            <span class="kpi-foot">비식별 장부</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">코옵 품앗이</span>
+            <span class="kpi-val indigo" id="kpi-coop">0 / 0</span>
+            <span class="kpi-foot">넘김 / 받음</span>
+          </div>
+        </div>
+
+        <button type="button" class="primary-cta" id="btn-open-job-sheet">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+          </svg>
+          10초 일감 기록하기
+        </button>
+
+        <div class="notice-banner">
+          <span>🔒</span>
+          <span>손님 이름·전화번호·상세 동호수는 저장하지 않고 <b>동네·작업·금액만</b> 기록합니다.</span>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">최근 일감 · 연계 기록</h2>
+            <span class="section-sub" id="job-list-count">0건</span>
+          </div>
+          <div class="chip-row" id="home-filter-chips" style="margin-bottom: 12px;">
+            <button type="button" class="chip active" data-filter="전체">전체</button>
+            <button type="button" class="chip" data-filter="직접 완료">직접 완료</button>
+            <button type="button" class="chip" data-filter="파트너 연계">파트너 연계</button>
+          </div>
+          <div class="feed-list" id="job-feed-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB 2: REPORT GENERATOR -->
+      <section class="tab-view" id="view-report" aria-label="10분 카톡 사진 보고서">
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">10분 카톡 사진 보고서 만들기</h2>
+            <button type="button" class="btn btn-sm btn-soft-blue" id="btn-fill-demo-photos">샘플 사진 채우기</button>
+          </div>
+          <div class="notice-banner emerald" style="margin-bottom: 12px;">
+            <span>🛡️</span>
+            <span><b>GPS 위치정보 자동 제거됨:</b> 올린 사진은 새 이미지로 다시 그려 위치정보를 지웁니다.</span>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="rep-dong">현장 동네</label>
+              <select class="select" id="rep-dong">
+                <option value="신촌동">신촌동</option>
+                <option value="연희동">연희동</option>
+                <option value="창천동">창천동</option>
+                <option value="대현동">대현동</option>
+                <option value="홍제동">홍제동</option>
+                <option value="홍은동">홍은동</option>
+                <option value="남가좌동">남가좌동</option>
+                <option value="북가좌동">북가좌동</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="rep-client">의뢰처 구분</label>
+              <select class="select" id="rep-client">
+                <option value="부동산 소장님">부동산 소장님</option>
+                <option value="원룸·건물주님">원룸·건물주님</option>
+                <option value="거주 세입자님">거주 세입자님</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="rep-task">작업 항목</label>
+              <input type="text" class="input" id="rep-task" value="싱크대 수전·앵글밸브 교체" placeholder="예: 싱크대 수전 교체" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="rep-amount">총 금액 (원)</label>
+              <input type="number" class="input" id="rep-amount" value="120000" min="0" step="1000" />
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="rep-cause">확인된 원인</label>
+              <input type="text" class="input" id="rep-cause" value="기존 수전 패킹 노후 및 앵글밸브 부식" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="rep-pay">결제 / 영수증</label>
+              <select class="select" id="rep-pay">
+                <option value="계좌이체 · 현금영수증">계좌이체 · 현금영수증</option>
+                <option value="카드결제 · 매출전표">카드결제 · 매출전표</option>
+                <option value="계좌이체 · 세금계산서">계좌이체 · 세금계산서</option>
+                <option value="현장 확인 후 정산">현장 확인 후 정산</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 10px;">
+            <label class="form-label">전·중·후 사진 4컷 (탭해서 촬영/선택)</label>
+            <div class="photo-grid" id="photo-slots-grid">
+              <label class="photo-slot" data-slot="0">
+                <input type="file" accept="image/*" data-slot-input="0" />
+                <span>📷</span>
+                <span style="font-size:12px;font-weight:700;">1. 작업 전</span>
+                <span style="font-size:11px;color:var(--text-muted);">고장·기존 노후 부위</span>
+              </label>
+              <label class="photo-slot" data-slot="1">
+                <input type="file" accept="image/*" data-slot-input="1" />
+                <span>🔧</span>
+                <span style="font-size:12px;font-weight:700;">2. 부품 교체</span>
+                <span style="font-size:11px;color:var(--text-muted);">부식 부품·새 부품</span>
+              </label>
+              <label class="photo-slot" data-slot="2">
+                <input type="file" accept="image/*" data-slot-input="2" />
+                <span>✨</span>
+                <span style="font-size:12px;font-weight:700;">3. 작업 후</span>
+                <span style="font-size:11px;color:var(--text-muted);">교체 완료 상태</span>
+              </label>
+              <label class="photo-slot" data-slot="3">
+                <input type="file" accept="image/*" data-slot-input="3" />
+                <span>💧</span>
+                <span style="font-size:12px;font-weight:700;">4. 물기 0 확인</span>
+                <span style="font-size:11px;color:var(--text-muted);">휴지 건조 테스트</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="canvas-wrap">
+            <canvas id="report-canvas" width="1080" height="1350"></canvas>
+          </div>
+          <div class="grid-2" style="margin-top: 10px;">
+            <button type="button" class="btn btn-primary" id="btn-download-report">🖼️ 비교 사진 저장</button>
+            <button type="button" class="btn btn-soft-blue" id="btn-share-report">📤 바로 공유하기</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">카톡 전송 문구 (보증 기준 포함)</h2>
+            <button type="button" class="btn btn-sm btn-soft-emerald" id="btn-copy-kakao">📋 문구 복사</button>
+          </div>
+          <div class="kakao-preview" id="kakao-report-preview"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: CO-OP PARTNERS -->
+      <section class="tab-view" id="view-coop" aria-label="코옵 파트너 장부">
+        <div class="card">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">주변 기사 · 파트너 협업망</h2>
+              <span class="section-sub" id="coop-summary-line">확정 0곳 · 넘김 0 / 받음 0</span>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" id="btn-open-partner-sheet">+ 파트너 추가</button>
+          </div>
+          <div class="notice-banner indigo" style="margin-bottom: 10px;">
+            <span>🤝</span>
+            <span>보일러·가스·매립 누수·220V 등은 조건 충족 전까지 파트너 연계로 처리하고, 품앗이 균형을 기록합니다.</span>
+          </div>
+          <div class="chip-row" id="coop-filter-chips">
+            <button type="button" class="chip active" data-tier="전체">전체</button>
+            <button type="button" class="chip" data-tier="핵심 파트너">핵심 파트너</button>
+            <button type="button" class="chip" data-tier="단짝 품앗이">단짝 품앗이</button>
+            <button type="button" class="chip" data-tier="2단계 확장">2단계 확장</button>
+          </div>
+        </div>
+
+        <div class="feed-list" id="partner-list"></div>
+      </section>
+
+      <!-- TAB 4: GUIDE & STANDARDS -->
+      <section class="tab-view" id="view-guide" aria-label="단가표 및 현장 기준">
+        <div class="grid-2">
+          <a class="btn btn-soft-blue" style="text-decoration:none;padding:12px;" href="./guide.html">📖 팀 핸드북 보기</a>
+          <a class="btn btn-soft-indigo" style="text-decoration:none;padding:12px;" href="./proposal.html">📄 부동산 제안서</a>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">표준 안내 단가 계산기</h2>
+            <span class="section-sub">참고용 범위</span>
+          </div>
+          <div class="chip-row" id="price-calc-chips"></div>
+          <div class="price-result" id="price-calc-result"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">어디까지 할지 선 긋기 (3단 기준)</h2>
+          </div>
+          <div class="notice-banner emerald" style="margin-bottom: 8px;">
+            <span>✅</span>
+            <div><b>바로 우리가 하는 일:</b> 수전·앵글밸브·고압호스, 변기 속 부속·트랩·실리콘, 노출 배관 미세 물샘, 수도·배관 해빙·보온, 원룸 빈 방 묶음 점검</div>
+          </div>
+          <div class="notice-banner indigo">
+            <span>🤝</span>
+            <div><b>조건부 · 파트너 연계:</b> 가스보일러·온수기, 가스배관·연통, 분배기 본체, 220V 배선·두꺼비집<i>(초반 파트너 연계 중심)</i>, 2층+ 바깥벽 앵글·바닥 깨는 누수<i>(전문팀 연결)</i></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">✅ 올리기 전 10초 확인</h2>
+            <span class="section-sub">글·광고·사진</span>
+          </div>
+          <div class="notice-banner indigo" style="margin-bottom: 8px;">
+            <span>🔍</span>
+            <div>금지·보류 품목 없음 · 현직 2명 노출 0 · 제조사명 없음(경력은 "보일러 제조사 서비스 협력점 OO년" + 독립 설비 업체 고지) · 고객 이름·전화·동호수·위치정보 지움 · 보험 가입 완료이고 보증 범위를 작업 전 동의받음. <a href="./guide.html#field">자세히</a></div>
+          </div>
+          <div class="notice-banner emerald">
+            <span>🔒</span>
+            <div><b>3인 보안 약속:</b> 개인 계정·개인 폰으로만 열기 · 대리점 PC·와이파이 금지 · 손님 이름·전화·주소 적지 않기 · 외부 공유 금지</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">🤔 애매한 9가지 O / X 정하기</h2>
+            <span class="section-sub">탭하면 저장됨</span>
+          </div>
+          <div id="ambiguous-ox-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-head">
+            <h2 class="section-title">실행 우선 체크리스트</h2>
+            <span class="section-sub" id="checklist-progress">0/6</span>
+          </div>
+          <div id="prep-checklist"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom 4-Tab Bar -->
+    <nav class="bottom-nav" aria-label="주요 메뉴">
+      <button type="button" class="nav-item active" data-tab="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path>
+        </svg>
+        <span>홈</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="report">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <circle cx="8.5" cy="10.5" r="1.5"></circle>
+          <path d="M21 15l-5-5L5 19"></path>
+        </svg>
+        <span>보고서</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="coop">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <span>코옵</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="guide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+          <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+          <line x1="9" y1="12" x2="15" y2="12"></line>
+          <line x1="9" y1="16" x2="13" y2="16"></line>
+        </svg>
+        <span>기준표</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Sheet 1: 10-Second Job Entry -->
+  <div class="sheet-backdrop" id="sheet-job">
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="10초 일감 기록">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <h3 class="sheet-title">10초 일감 기록</h3>
+        <button type="button" class="btn btn-sm" data-close-sheet="sheet-job">닫기</button>
+      </div>
+
+      <form id="form-add-job">
+        <div class="form-group">
+          <label class="form-label">동네 선택 (상세 주소 입력 금지)</label>
+          <div class="chip-row" id="job-dong-chips"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">작업 종류</label>
+          <div class="chip-row" id="job-type-chips"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">들어온 곳</label>
+          <div class="chip-row" id="job-source-chips"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">처리 방식</label>
+          <div class="chip-row" id="job-mode-chips"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="job-amount-input">금액 (원)</label>
+          <input type="number" class="input" id="job-amount-input" value="120000" min="0" step="1000" />
+          <div class="chip-row" style="margin-top: 6px;">
+            <button type="button" class="chip" data-quick-amt="0">0원(연계)</button>
+            <button type="button" class="chip" data-quick-amt="99000">9.9만</button>
+            <button type="button" class="chip" data-quick-amt="120000">12만</button>
+            <button type="button" class="chip" data-quick-amt="150000">15만</button>
+            <button type="button" class="chip" data-quick-amt="200000">20만</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="job-note-input">간단 메모 (비식별)</label>
+          <input type="text" class="input" id="job-note-input" placeholder="예: 원룸 싱크대 수전·고압호스 교체" />
+        </div>
+
+        <label class="check-item" style="margin-bottom: 14px;">
+          <input type="checkbox" id="job-photo-done" checked />
+          <span class="check-text">10분 카톡 사진 보고서 전송 완료</span>
+        </label>
+
+        <button type="submit" class="primary-cta">저장하기</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sheet 2: Add Partner -->
+  <div class="sheet-backdrop" id="sheet-partner">
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="파트너 추가">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <h3 class="sheet-title">협업 파트너 추가</h3>
+        <button type="button" class="btn btn-sm" data-close-sheet="sheet-partner">닫기</button>
+      </div>
+
+      <form id="form-add-partner">
+        <div class="form-group">
+          <label class="form-label" for="pt-name">분야 및 파트너명</label>
+          <input type="text" class="input" id="pt-name" required placeholder="예: [홍제] 김사장님 보일러·가스팀" />
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="pt-tier">등급</label>
+            <select class="select" id="pt-tier">
+              <option value="핵심 파트너">핵심 파트너</option>
+              <option value="단짝 품앗이">단짝 품앗이</option>
+              <option value="2단계 확장">2단계 확장</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pt-way">협업 방식</label>
+            <select class="select" id="pt-way">
+              <option value="일감 맞교환 품앗이">일감 맞교환 품앗이</option>
+              <option value="면허 손님 직접 연결">면허 손님 직접 연결</option>
+              <option value="정식 협업비 정산">정식 협업비 정산</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="pt-area">권역</label>
+            <select class="select" id="pt-area">
+              <option value="서대문구">서대문구</option>
+              <option value="은평구">은평구</option>
+              <option value="마포구">마포구</option>
+              <option value="인접구">인접구</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="pt-phone">연락처 (선택)</label>
+            <input type="tel" class="input" id="pt-phone" placeholder="010-0000-0000" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="pt-memo">협업 메모</label>
+          <input type="text" class="input" id="pt-memo" placeholder="예: 큰 누수 넘기고 잔설비 받아오기" />
+        </div>
+        <button type="submit" class="primary-cta">파트너 저장</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sheet 3: Settings & Backup -->
+  <div class="sheet-backdrop" id="sheet-settings">
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="가게 정보 및 백업">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <h3 class="sheet-title">가게 정보 · 백업</h3>
+        <button type="button" class="btn btn-sm" data-close-sheet="sheet-settings">닫기</button>
+      </div>
+
+      <form id="form-settings">
+        <div class="form-group">
+          <label class="form-label" for="set-shop">가게 이름 (제조사명 제외)</label>
+          <input type="text" class="input" id="set-shop" />
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="set-owner">담당 기사명</label>
+            <input type="text" class="input" id="set-owner" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="set-years">협력점 경력 연수</label>
+            <input type="text" class="input" id="set-years" placeholder="예: 8" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="set-phone">대표 연락처</label>
+            <input type="text" class="input" id="set-phone" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="set-kakao">카톡 채널 ID</label>
+            <input type="text" class="input" id="set-kakao" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="set-insured">
+            <input type="checkbox" id="set-insured" /> 누수 배상보험 가입 완료 (가입 후에만 체크 · 체크 전엔 보험 문구가 나오지 않습니다)
+          </label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" style="margin-bottom: 12px;">가게 정보 저장</button>
+      </form>
+
+      <div class="grid-2" style="margin-bottom: 10px;">
+        <button type="button" class="btn btn-soft-blue" id="btn-export-json">💾 데이터 백업 저장</button>
+        <label class="btn" style="cursor: pointer;">
+          📂 백업 불러오기
+          <input type="file" id="input-import-json" accept=".json,application/json" style="display:none;" />
+        </label>
+      </div>
+      <button type="button" class="btn btn-full" id="btn-reset-demo" style="color: var(--red);">샘플 데이터 초기화</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

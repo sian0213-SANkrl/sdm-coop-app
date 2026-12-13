@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>서대문 설비 코옵 · 3인 팀 통합 핸드북</title>
+  <link rel="stylesheet" href="./pages.css" />
+</head>
+<body>
+  <header class="doc-topbar">
+    <div class="doc-topbar-inner">
+      <nav class="nav-pills" aria-label="문서 이동">
+        <a class="nav-pill" href="./index.html">📱 현장 앱</a>
+        <a class="nav-pill active" href="./guide.html">📖 팀 핸드북</a>
+        <a class="nav-pill" href="./proposal.html">📄 대외 제안서</a>
+      </nav>
+      <div class="top-actions">
+        <input type="search" class="search-input" id="doc-search" placeholder="키워드 빠른 찾기 (예: 해빙, 명함, 보증)" />
+        <button type="button" class="btn btn-primary" id="btn-print-doc">🖨️ PDF / 인쇄</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-container">
+    <aside class="toc-sidebar" aria-label="목차">
+      <h2 class="toc-title">목차 한눈에 보기</h2>
+      <ul class="toc-list">
+        <li><a href="#index">0. 한눈에 보기</a></li>
+        <li><a href="#fixed">1. 확정된 것</a></li>
+        <li><a href="#scope-decide">2-1. 일의 범위</a></li>
+        <li><a href="#ops-decide">2-2. 업무·영업 방식</a></li>
+        <li><a href="#money-decide">2-3. 수익배분</a></li>
+        <li><a href="#unknowns">3. 미확인 쟁점</a></li>
+        <li><a href="#go-stop">4. 계속/접기 기준</a></li>
+        <li><a href="#overview">부록 A. 큰 그림</a></li>
+        <li><a href="#scope">부록 B. 선 긋기</a></li>
+        <li><a href="#coop">부록 C. 코옵 규칙</a></li>
+        <li><a href="#budget">부록 D. 비용 · 단가</a></li>
+        <li><a href="#field">부록 E. 현장 · 보고서</a></li>
+        <li><a href="#sales">부록 F. 이름 · 홍보 · 영업</a></li>
+        <li><a href="#team">부록 G. 합의서 초안</a></li>
+        <li><a href="#later">부록 H. 2단계 참고</a></li>
+        <li><a href="#changelog">변경 기록</a></li>
+      </ul>
+    </aside>
+
+    <main class="docs-main">
+      <!-- HERO -->
+      <section class="hero-card">
+        <span class="hero-badge">3인 결정 회의용 가이드라인</span>
+        <h1 class="hero-title">서대문구 3인 + 주변 기사 코옵 사업 핸드북</h1>
+        <p class="hero-desc">
+          사무실·면허·큰 자금을 쓰기 전에 <b>대리점 밖에서 스스로 문의가 들어오고 일감으로 이어지는지</b> 가볍게 확인하고,
+          주변 전문 파트너와 일감을 주고받으며 키우는 실행 기준서입니다.
+        </p>
+        <div class="hero-meta">
+          <span class="hero-tag">3명 모두 현직 유지 방안</span>
+          <span class="hero-tag">문서는 결정하지 않습니다 · 회의 결정칸에 기록</span>
+          <span class="hero-tag">홍보 3곳: 플레이스 · 당근 · 부동산</span>
+          <span class="hero-tag">숫자는 모두 [참고용 가정치]</span>
+        </div>
+      </section>
+
+
+      <!-- 0. INDEX -->
+      <section class="doc-section" id="index">
+        <h2 class="sec-title">0. 한눈에 보기</h2>
+        <div class="callout indigo">
+          <div class="callout-head">이 문서는</div>
+          <ul>
+            <li><b>무엇:</b> 서대문구 생활설비 + 주변 기사 협업망 사업을 3명의 기사가 같이 준비하는 공동 기준서입니다.</li>
+            <li><b>어떻게 쓰나:</b> 문서가 결정하지 않습니다. 3인 회의에서 항목마다 선택지와 판단 기준을 보고 정한 뒤 "회의 결정"칸에 적습니다. "참고 추천"은 참고일 뿐입니다.</li>
+            <li><b>전제:</b> 3명 모두 퇴직 없이 현직을 유지합니다 (서면계약 없음, 3.3% 위탁). 올겨울 시즌오프에 낮은 수요로 되는지 보는 시험 단계입니다. 숫자는 모두 [참고용 가정치]입니다.</li>
+            <li><b>먼저 정할 3가지:</b> 일의 범위 · 업무와 영업 방식 · 수익배분</li>
+          </ul>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>장</th><th>내용</th><th>현황</th></tr></thead>
+            <tbody>
+              <tr><td><a href="#fixed">1. 확정된 것</a></td><td>3명 모두 지킬 선과 이미 정한 원칙</td><td>● 10개</td></tr>
+              <tr><td><a href="#scope-decide">2-1. 일의 범위</a></td><td>시간대, 급한 일, 약속 문구, 애매한 작업, 보일러 문의</td><td>○ 5개</td></tr>
+              <tr><td><a href="#ops-decide">2-2. 업무와 영업 방식</a></td><td>창구, 배정, 2인 작업, 명의, 영업 경로, 파트너</td><td>○ 6개</td></tr>
+              <tr><td><a href="#money-decide">2-3. 수익배분</a></td><td>먼저 빼는 것, 나누는 방식, 기여 인정, 초기 비용, 정산, 접을 때</td><td>○ 6개</td></tr>
+              <tr><td><a href="#unknowns">3. 미확인 쟁점</a></td><td>대리점 관계, 세금, 보험, 세관, 파트너 연계</td><td>△ 5개</td></tr>
+              <tr><td><a href="#go-stop">4. 계속/접기 기준</a></td><td>3가지 질문 + 3인이 정할 최소 선</td><td>○ 1개</td></tr>
+              <tr><td><a href="#overview">부록 A~H</a></td><td>현장 운영 매뉴얼 (선 긋기, 코옵, 단가, 양식, 멘트, 합의서 초안)</td><td>참고</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:13px;">● 확정 · ○ 3인 결정 필요 · △ 미확인(확인 방법 있음). 결정이 바뀌면 이 문서를 먼저 고치고 맨 뒤 <a href="#changelog">변경 기록</a>에 남깁니다.</p>
+      </section>
+
+      <!-- 1. FIXED -->
+      <section class="doc-section" id="fixed">
+        <h2 class="sec-title">1. 확정된 것 (3명 모두 지킬 선)</h2>
+        <div class="callout green">
+          <div class="callout-head">● 이미 정한 원칙</div>
+          <ul>
+            <li><b>F1. 팀:</b> 현직 서비스기사 3명이 함께 준비합니다. 이 문서는 3명 모두 현직을 유지하는 방안을 기본으로 씁니다.</li>
+            <li><b>F2. 고객정보:</b> 대리점 고객 정보는 저장하지 않고, 먼저 연락하지 않습니다.</li>
+            <li><b>F3. 가격:</b> 대리점 현장에서 가격 제안·권유를 하지 않습니다.</li>
+            <li><b>F4. 분리:</b> 근무시간·회사 차량·회사 자재를 이 사업에 쓰지 않습니다.</li>
+            <li><b>F5. 명함:</b> AS 현장에서는 고객이 대리점 미취급 품목을 먼저 물을 때만, 브랜드명과 연락처만 적힌 명함을 건넵니다.</li>
+            <li><b>F6. 보일러:</b> 대리점이 하는 일반가정 보일러 교체·신규설치는 겹치는 품목이라 먼저 건드리지 않습니다. AS 현장에서 보일러 영업을 하지 않습니다.</li>
+            <li><b>F7. 이름·경력:</b> 상호·광고·계정에 제조사 이름을 쓰지 않습니다. 경력은 "보일러 제조사 서비스 협력점 OO년" + "특정 제조사 공식센터가 아닌 독립 설비 업체"로 씁니다.</li>
+            <li><b>F8. 보험:</b> 누수 배상보험 가입 전에는 유료 작업을 하지 않습니다.</li>
+            <li><b>F9. 넘기는 일:</b> 가스보일러·온수기, 가스배관·연통, 분배기 본체, 220V 배선은 면허 파트너에게 넘기고, 2층 이상 바깥벽 앵글·바닥 깨는 누수는 전문팀에 넘깁니다.</li>
+            <li><b>F10. 확인된 법:</b> 가스·난방공사는 금액과 상관없이 "경미한 공사" 예외에서 빠집니다 (건설산업기본법 시행령 제8조). 작은 금액이라도 면허 없이 하면 안 됩니다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2-1 -->
+      <section class="doc-section" id="scope-decide">
+        <h2 class="sec-title">2-1. 3인이 정할 것: 일의 범위</h2>
+        <p style="font-size:13px;">지금 바로 할 수 있는 일(수전·밸브, 변기 부속·트랩·실리콘, 노출 배관 물샘, 해빙·보온, 빈 방 묶음 점검)은 부록 B에 있습니다. 아래는 그 범위를 셋이 현직인 상태에 맞추기 위해 정할 것입니다.</p>
+
+        <div class="callout blue" id="d1">
+          <div class="callout-head">○ D1. 일하는 시간대 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 주말·휴무일만 / 나. 평일 저녁 + 주말·휴무일</li><li><b>판단 기준:</b> ① 세 사람의 근무 일정과 겹치지 않는가 ② 퇴근 후 이동·작업 시간이 안전한가(야간 소음·주민 민원) ③ 근무시간 분리 원칙이 지켜지는가</li><li><b>참고 추천:</b> 나. 빈 방 점검처럼 저녁에도 들어갈 수 있는 일이 있어서 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d2">
+          <div class="callout-head">○ D2. 급한 일(해빙·물샘) 받는 기준 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 받지 않고 예약 일만 / 나. 근무 외 시간에 갈 수 있을 때만 / 다. 못 가면 파트너에게 넘김</li><li><b>판단 기준:</b> ① 손님을 기다리게 해서 신뢰를 깎지 않는가 ② 근무 중 연락받고 빠져나가는 일이 생기지 않는가</li><li><b>참고 추천:</b> 나 + 다 (갈 수 있으면 가고, 못 가면 바로 파트너 연결)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d3">
+          <div class="callout-head">○ D3. 손님에게 하는 약속 문구 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. "문의 당일 회신, 방문은 저녁·주말 예약" / 나. 기존 "영업시간 내 2시간 내 연락, 일정 시 당일 출동"</li><li><b>판단 기준:</b> ① 셋 다 현직일 때 실제로 지킬 수 있는가 ② 제안서·명함·플레이스 문구를 함께 바꿔야 하는가</li><li><b>참고 추천:</b> 가. 지킬 수 없는 약속은 신뢰를 깎음 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d4">
+          <div class="callout-head">○ D4. 애매한 작업 9가지 O/X <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 부록 B의 9가지 표 (세관·분배기 청소, 변기 통교체, 막힘, 에어컨 재설치, 보일러 간단 점검, 벽속 누수, 매립 수전, 야간 출동, 스마트 센서)</li><li><b>판단 기준:</b> ① 1명이 근무 외 시간 안에 끝낼 수 있는가 ② 대리점과 겹치는가 ③ 하자·사고가 나면 감당할 수 있는가 ④ 면허 해당 여부가 미확인인가(3장 U4)</li><li>회의 결정은 부록 B 표 또는 앱 "기준표" 탭에 기록</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d5">
+          <div class="callout-head">○ D5. 보일러 문의가 왔을 때 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. "대리점 취급 품목이라 안내하지 않음" / 나. 면허 파트너 연결 / 다. 결정 보류</li><li><b>판단 기준:</b> ① 대리점 경합 품목을 건드리는가 (확정 원칙 1장 F6) ② 손님이 헛걸음했다고 느끼지 않는가</li><li><b>참고 추천:</b> 가. 확정 원칙과 가장 덜 부딪힘 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+      </section>
+
+      <!-- 2-2 -->
+      <section class="doc-section" id="ops-decide">
+        <h2 class="sec-title">2-2. 3인이 정할 것: 업무와 영업 방식</h2>
+
+        <div class="callout blue" id="d6">
+          <div class="callout-head">○ D6. 손님 문의는 누가 받나 (창구) <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 공용 창구(업무용 번호 1개 + 카톡 채널) + 당번 순번 / 나. 창구 담당 1명 고정</li><li><b>판단 기준:</b> ① 셋 다 현직일 때 누구 번호가 드러나는가 ② 누가 받은 손님인지 기록이 남는가 (수익배분과 연결) ③ 퇴근 후 응답이 비는 시간이 생기는가</li><li><b>참고 추천:</b> 가. 셋이 대등한 구조라 창구도 대등해야 "내 손님" 다툼이 없음 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d7">
+          <div class="callout-head">○ D7. 일감은 누가 가나 (배정) <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 받은 사람이 감 / 나. 순번 / 다. 그날 갈 수 있는 사람 중 가까운 사람</li><li><b>판단 기준:</b> ① 공평하다고 느끼는가 ② 근무시간을 피할 수 있는가 ③ 같은 손님을 같은 사람이 이어서 맡는가</li><li><b>참고 추천:</b> 단골은 처음 간 사람 → 그다음은 갈 수 있는 사람 중 가까운 사람 → 같으면 이번 주 건수 적은 사람 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d8">
+          <div class="callout-head">○ D8. 2명 필요한 작업 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 셋 중 2명이 같이 감 / 나. 품앗이 기사 / 다. 거절·외주</li><li><b>판단 기준:</b> ① 두 사람의 쉬는 시간이 맞는가 ② 안전한가 ③ 그 일의 수익이 2명 시간을 쓸 만한가</li><li><b>참고 추천:</b> 가 (안 맞으면 다)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d9">
+          <div class="callout-head">○ D9. 가게 이름과 계정 명의 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 1명 명의로 개설 / 나. 명의는 1명, 비밀번호·관리 규칙은 셋 공유</li><li><b>판단 기준:</b> ① 대리점에 드러나는 위험 ② 누가 나가면 계정·리뷰·번호는 누구 것인가 (부록 G 합의서 제8조)</li><li><b>참고 추천:</b> 나 + 소유 규칙을 합의서에 적기 (참고)</li><li>상호 후보와 확인 절차는 부록 F 참고</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d10">
+          <div class="callout-head">○ D10. 영업 경로와 홍보 창구 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> A(AS 현장 명함, 확정 규칙대로) / B(지인) / C(건물주·부동산) 중 무엇을 먼저 열지 · 홍보 창구는 플레이스·당근·부동산 방문 중 어디까지</li><li><b>판단 기준:</b> ① 근무 외 시간으로 감당되는가 ② A는 확정 규칙(1장 F5)을 벗어나지 않는가 ③ C의 영업 포인트는 프리러닝 뒤에 정하기로 함</li><li><b>참고 추천:</b> B와 온라인 창구(플레이스·당근)로 시작, C는 프리러닝 뒤 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d11">
+          <div class="callout-head">○ D11. 주변 기사(파트너) 협업 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 기본 방식: A. 일감 맞교환 / B. 정식 협업비 / C. 면허 공사는 손님과 직접 계약 · 처음 잡을 파트너 수</li><li><b>판단 기준:</b> ① 돈이 오가지 않아 다툼이 적은가 ② 면허 공사를 우리가 받아 하청 주는 구조가 아닌가 (3장 U5)</li><li><b>참고 추천:</b> A를 기본, 면허 공사는 C (참고)</li><li>파트너 확인 4가지·첫 인사 문구는 부록 C</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+      </section>
+
+      <!-- 2-3 -->
+      <section class="doc-section" id="money-decide">
+        <h2 class="sec-title">2-3. 3인이 정할 것: 수익배분</h2>
+        <p style="font-size:13px;">셋 다 현직이므로 시험 기간부터 3명이 어떻게 나눌지 정해야 합니다. 금액은 비워 두고 원칙부터 정합니다.</p>
+
+        <div class="callout blue" id="d12">
+          <div class="callout-head">○ D12. 매출에서 먼저 빼는 것 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 재료비 · 파트너/외주비 · 공용비(보험·홍보·소모품) · 세금 몫을 건마다 뺄지, 월말에 한 번에 뺄지</li><li><b>판단 기준:</b> ① 기록이 번거롭지 않은가 ② 세금 몫을 따로 떼어 두지 않으면 나중에 부족해지지 않는가 (세금 몫 크기는 3장 U2 확인 후)</li><li><b>참고 추천:</b> 건마다 기록, 월말에 한 번 정산 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d13">
+          <div class="callout-head">○ D13. 남는 돈 나누는 방식 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 직접 일한 사람 몫 + 팀 공동 몫 (비율은 회의에서) / 나. 3등분 / 다. 기여 점수</li><li><b>판단 기준:</b> ① 일한 만큼이 보이는가 ② 세 사람의 시간 투입이 다를 때 불만이 없는가 ③ 계산이 쉬운가</li><li><b>참고 추천:</b> 가. 셋 다 현직이라 투입 시간이 사람마다 다를 수 있음 (참고)</li><li>노션 예시: 직접 일한 사람 60~70% / 팀 30~40% (가정치, 회의에서 정함)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d14">
+          <div class="callout-head">○ D14. 창구·영업 기여 인정 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 문의를 받은 당번·일감을 가져온 사람에게 소개 몫 / 나. 팀 공동 몫에 포함</li><li><b>판단 기준:</b> ① 현장에 못 가는 사람도 기여가 인정되는가 ② 계산이 복잡해지지 않는가</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d15">
+          <div class="callout-head">○ D15. 초기 비용(공구·보험·홍보) <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 가. 셋이 똑같이 냄 / 나. 낸 사람이 남는 돈에서 먼저 돌려받음 · 공구는 개인 것인가 공용인가</li><li><b>판단 기준:</b> ① 누가 얼마 냈는지 기록되는가 ② 접을 때 공구·돈을 어떻게 나누는가</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d16">
+          <div class="callout-head">○ D16. 정산 주기와 기록 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 정산 주기(월 1회 등) · 기록 위치(앱 일감 기록 등) · 누가 정리하나</li><li><b>판단 기준:</b> ① 셋이 같은 기록을 볼 수 있는가 ② 고객정보 없이 동네·작업·금액만 남는가</li><li><b>참고 추천:</b> 월 1회, 앱 일감 기록 기준 (참고)</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+        <div class="callout blue" id="d17">
+          <div class="callout-head">○ D17. 접을 때 정리 <span class="tag tag-blue">3인 결정</span></div>
+          <ul><li><b>선택지:</b> 남은 돈 · 공구 · 계정·번호 · 진행 중인 A/S 처리</li><li><b>판단 기준:</b> ① 서로 빚이나 추가 출자 없이 끝낼 수 있는가 ② 1년 무상 A/S 약속은 누가 끝까지 지키는가</li><li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li></ul>
+        </div>
+
+      </section>
+
+      <!-- 3 -->
+      <section class="doc-section" id="unknowns">
+        <h2 class="sec-title">3. 미확인 쟁점과 확인 방법</h2>
+        <p style="font-size:13px;">아래는 아직 확인되지 않은 것입니다. 이 문서는 법률·세무 자문이 아닙니다. 확인 방법대로 확인한 뒤 1장(확정)으로 옮깁니다.</p>
+
+        <div class="callout amber" id="u1">
+          <div class="callout-head">△ U1. 대리점과의 관계 <span class="tag tag-amber">미확인</span></div>
+          <ul><li><b>판단 기준:</b> 서면계약 없음·3.3% 위탁 전제. 서면 겸업 금지 조항은 없지만 구두 약속·관행, 경합 품목(보일러)·고객 문제로 분쟁이 생길 수 있는지 모름</li><li><b>확인 방법:</b> 각자 대리점과 받은 구두 조건·관행을 정리해 회의에서 공유. 필요하면 노무·법률 상담 (법률 자문 아님)</li></ul>
+        </div>
+
+        <div class="callout amber" id="u2">
+          <div class="callout-head">△ U2. 세금과 증빙 <span class="tag tag-amber">미확인</span></div>
+          <ul><li><b>판단 기준:</b> 과세 유형에 따라 세금계산서·카드 결제·현금영수증 발행이 가능한지, 3.3% 소득과 합쳐질 때 세금이 어떻게 되는지 모름</li><li><b>확인 방법:</b> 세무사 상담. 확인 전에는 손님에게 세금계산서 발행을 약속하지 않음</li></ul>
+        </div>
+
+        <div class="callout amber" id="u3">
+          <div class="callout-head">△ U3. 누수 배상보험 <span class="tag tag-amber">미확인</span></div>
+          <ul><li><b>판단 기준:</b> 면허 없이 하는 작업에서 사고가 나도 보험금이 나오는지(무면허 면책) 모름</li><li><b>확인 방법:</b> 보험 가입 전 보험사에 서면으로 확인</li></ul>
+        </div>
+
+        <div class="callout amber" id="u4">
+          <div class="callout-head">△ U4. 난방배관 세관·분배기 세척 <span class="tag tag-amber">미확인</span></div>
+          <ul><li><b>판단 기준:</b> 면허가 필요한 난방공사에 해당하는지 모름 (회색지대)</li><li><b>확인 방법:</b> 구청에 서면 질의. 답이 오기 전까지 홍보·판매 보류</li></ul>
+        </div>
+
+        <div class="callout amber" id="u5">
+          <div class="callout-head">△ U5. 파트너 연계 방식 <span class="tag tag-amber">미확인</span></div>
+          <ul><li><b>판단 기준:</b> 무면허 상태에서 손님 돈을 받아 면허 업체에 하청을 주면 무면허 도급·명의 대여 문제가 되는지 모름</li><li><b>확인 방법:</b> 법률 상담. 확인 전에는 면허 공사를 손님과 파트너가 직접 계약하는 방식만 씀</li></ul>
+        </div>
+
+      </section>
+
+      <!-- 4 -->
+      <section class="doc-section" id="go-stop">
+        <h2 class="sec-title">4. 계속할지 / 접을지 기준</h2>
+        <div class="callout blue" id="d18">
+          <div class="callout-head">○ D18. 시험 기간 판단 기준 <span class="tag tag-blue">3인 결정</span></div>
+          <ul>
+            <li><b>3가지 질문:</b> ① 대리점 밖에서 문의가 오는가 ② 실제 일감으로 이어지는가 ③ 썼던 손님이 다시 부르는가</li>
+            <li><b>3인이 정할 최소 선:</b> 시험 기간 [&nbsp;&nbsp;&nbsp;]일 · 스스로 들어온 문의 비율 [&nbsp;&nbsp;&nbsp;]% · 감당할 최대 적자 [&nbsp;&nbsp;&nbsp;]만 원</li>
+            <li><b>점검 때:</b> 정기적으로(예: 매주 일요일) 문의·수주·재주문 기록을 함께 봅니다.</li>
+            <li><b>기준에 못 미치면:</b> 접기 / 일의 범위 줄이기 / 기간 연장 중 회의로 정합니다.</li>
+            <li><b>판단 기준:</b> 숫자를 미리 맞히려 하지 말고, 3개월 뒤 셋의 말이 갈리지 않을 만큼만 정합니다.</li>
+            <li><b>회의 결정:</b> [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;] · 날짜 [&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- APPENDIX INTRO -->
+      <div class="callout amber" style="margin-top:32px;">
+        <div class="callout-head">📎 여기부터 부록: 현장 운영 매뉴얼</div>
+        이전 핸드북 내용입니다. "현장 담당 1명만 대외 활동 · 현직 2명 비노출"을 전제로 쓰인 곳이 있어, 3명 현직 전제와 부딪히는 곳에는 <span class="tag tag-amber">회의 후 재작성</span> 표시를 달았습니다. 표시된 곳은 2장 결정이 끝난 뒤 고칩니다.
+      </div>
+
+      <!-- 1. OVERVIEW -->
+      <section class="doc-section" id="overview">
+        <h2 class="sec-title">부록 A. 큰 그림 &amp; 최소 안전선</h2>
+        <div class="grid-3">
+          <div class="bento-box">
+            <h4>🏠 손님·부동산 입장</h4>
+            <p>전화 한 통으로 <b>수전·해빙은 바로 해결</b>되고, 보일러·바닥 누수 같은 큰 공사도 믿을 만한 전문 팀으로 바로 연결됩니다.</p>
+          </div>
+          <div class="bento-box">
+            <h4>🔧 우리 3명 입장</h4>
+            <p>돈 되고 안전한 <b>생활 설비</b>에 집중하고, 위험하거나 면허·비싼 장비가 필요한 일은 파트너와 연계해 처리합니다.</p>
+          </div>
+          <div class="bento-box">
+            <h4>🤝 주변 기사님 입장</h4>
+            <p>보일러·누수·입주청소 사장님들이 귀찮아하는 <b>잔설비(수전·트랩) 일감을 우리가 받아오는</b> 서로 돕는 구조입니다.</p>
+          </div>
+        </div>
+
+        <div class="callout red">
+          <div class="callout-head">🛡️ 지금 바로 지킬 최소 안전선 4가지 (행정·법무 확인은 나중에 확장 시)</div>
+          <ul>
+            <li><b>1. 현직 2명 대외 비노출·대리점 분리:</b> <span class="tag tag-amber">회의 후 재작성</span> 초반 현장 응대·외부 계정은 지정된 <b>현장 담당 1명</b>만 맡고, 고객이 대리점 미취급 품목을 먼저 물을 때 외에는 명함을 건네지 않고, 회사 차·근무시간 사용과 고객 연락처 저장·선연락을 하지 않습니다.</li>
+            <li><b>2. 누수 배상보험 &amp; 작업 전 사진:</b> 대물·누수 보험 가입 전 유료 작업을 시작하지 않고, 오래된 집은 작업 전 옆 낡은 배관 상태부터 사진으로 남깁니다.</li>
+            <li><b>3. 독립 상호 &amp; 사실 경력 표기:</b> 상호·광고에 제조사 이름을 쓰지 않고, 경력은 <code>보일러 제조사 서비스 협력점 OO년</code> + <code>독립 설비 업체</code> 고지를 넣습니다.</li>
+            <li><b>4. 조건부 작업은 파트너 연계:</b> 보일러·가스·분배기 본체·220V·2층+ 외벽 앵글은 초반 단독 시공 대신 파트너 연계로 처리합니다.</li>
+          </ul>
+        </div>
+
+        <div class="callout indigo">
+          <div class="callout-head">🔒 3인 보안 약속</div>
+          <ul>
+            <li><b>개인 기기만:</b> 이 문서와 앱은 개인 계정·개인 폰·집 컴퓨터로만 엽니다.</li>
+            <li><b>대리점 장비 금지:</b> 회사 PC·공용 태블릿·사내 와이파이·사내 메신저로 열거나 보내지 않습니다.</li>
+            <li><b>손님 정보 비기재:</b> 손님 이름·전화·주소는 앱과 문서에 적지 않습니다.</li>
+            <li><b>외부 공유 금지:</b> 준비 내용과 링크를 동료·대리점·지인에게 공유하지 않습니다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. SCOPE -->
+      <section class="doc-section" id="scope">
+        <h2 class="sec-title">부록 B. 어디까지 할지 선 긋기 (3단 기준표)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:170px;">구분</th>
+                <th>구체적 작업 내용</th>
+                <th style="width:200px;">현장 처리 방식</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tag tag-green">✅ 바로 우리가 하는 일</span></td>
+                <td>
+                  • 싱크대·세면대·샤워 수전, 앵글밸브·고압호스 교체<br />
+                  • 변기 속 부속(물통 부품·시트), 배수 트랩, 실리콘 새로 쏘기<br />
+                  • 눈에 보이는 배관의 작은 물샘 수리·고무패킹 교체<br />
+                  • 실내·보일러 밑 등 장비가 닿는 수도·배관 해빙 및 보온재 감기<br />
+                  • 이사 전후 빈 방(원룸) 수전·변기부속·트랩·실리콘 묶음 점검
+                </td>
+                <td>누수 보험 가입 후<br /><b>현장 담당 1명이 바로 진행</b> <span class="tag tag-amber">회의 후 재작성</span></td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-amber">🤔 첫 회의 O/X 9가지</span></td>
+                <td>
+                  1. <b>난방배관 청소(세관)·분배기 청소·구동기 교체</b> <i>(초반 포함 여부 결정)</i><br />
+                  2. <b>변기 통교체(도기 전체)</b> <i>(1층·엘리베이터만 vs 계단 3층+ 추가비)</i><br />
+                  3. <b>하수구·변기 막힘 뚫기</b> <i>(간단한 관통기까지만 vs 넘김)</i><br />
+                  4. <b>에어컨 재설치</b> <i>(1층·베란다만 vs 초반 제외)</i><br />
+                  5. <b>보일러 간단 점검</b> <i>(대리점과 겹치므로 손 안 댈지)</i><br />
+                  6. <b>벽속·바닥속 누수</b> <i>(진단비만 받고 넘길지 vs 바로 연결)</i><br />
+                  7. <b>타일 깨는 매립 수전·방수·미장</b> <i>(하자·시간 문제로 제외 여부)</i><br />
+                  8. <b>밤 8시 이후 야간·휴일 출동</b> <i>(마감 시간 및 할증 기준)</i><br />
+                  9. <b>스마트 누수·동파 센서(IoT)</b> <i>(설비 단골 확보 후 2단계 테스트)</i>
+                </td>
+                <td><b>첫 회의에서 3명이 O/X 확정</b><br /><i>(현장 앱 기준표 탭에 저장 가능)</i></td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-indigo">🤝 조건부 · 파트너 연계</span></td>
+                <td>
+                  • <b>조건부 연계:</b> 가스보일러·온수기 설치/교체, 가스배관·연통·가스부품, 분배기 본체 통교체, 220V 전기선·벽 속 배선·두꺼비집 <i>(초반엔 파트너 연계 중심으로 처리, 여건·조건 충족 시 추후 직접 전환)</i><br />
+                  • <b>안전·장비 초과:</b> 2층+ 바깥벽 에어컨 앵글·줄타기, 바닥·벽 깨는 누수 공사, 땅속 상수도 본관 해빙, 믿을 도우미 없는 2인 무거운 작업
+                </td>
+                <td><b>파트너 연계 처리</b><br />면허·전문 파트너 연결 후 상호 일감 교류</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 3. CO-OP -->
+      <section class="doc-section" id="coop">
+        <h2 class="sec-title">부록 C. 코옵(협업망) 운영 규칙</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:175px;">등급</th>
+                <th>누구인가요?</th>
+                <th>맡는 역할 &amp; 초반 목표</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>① 핵심 운영팀 (우리 3명)</b></td>
+                <td>현직 기사 3명 <i>(초반엔 현장 1명만 활동)</i> <span class="tag tag-amber">회의 후 재작성</span></td>
+                <td>가게 이름·플레이스/당근·부동산 영업·10분 카톡 사진 보고서·품질 관리 (3명)</td>
+              </tr>
+              <tr>
+                <td><b>② 단짝 품앗이 기사</b></td>
+                <td>서대문·은평·마포권 1인 설비 기사</td>
+                <td>2명 필요한 무거운 일·한파/이사철 물량 몰릴 때 서로 백업 (1~2명)</td>
+              </tr>
+              <tr>
+                <td><b>③ 분야별 전문 파트너</b></td>
+                <td>보일러·가스 면허 / 바닥 누수·방수 / <b>입주청소·이사·도배</b> / 전기·하수구</td>
+                <td>조건부·전문 공사 연계 처리 + 반대로 우리에게 잔설비(수전·트랩) 일감 연결 (핵심 3곳 먼저)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="sub-title">일감 주고받기 &amp; 돈 나누기 3가지 방식</h3>
+        <div class="grid-3">
+          <div class="bento-box">
+            <h4>🔄 방식 A. 맞교환 품앗이</h4>
+            <p>돈 주고받지 않고 일감을 맞바꿉니다. (예: 바닥 누수 넘기고 ↔ 수전·트랩 받아오기) 세금·소개비 분쟁이 없어 <b>1순위 추천</b>.</p>
+          </div>
+          <div class="bento-box">
+            <h4>🧾 방식 B. 정식 협업비</h4>
+            <p>일반 작업 2인 지원 시 건당 정액(예: 8~12만 원), 일반 일감 정산은 영수증·원천징수로 깔끔하게 처리합니다. <i>(현금 뒷거래 금지)</i></p>
+          </div>
+          <div class="bento-box">
+            <h4>🤝 방식 C. 면허 손님 직접 연결</h4>
+            <p>보일러·가스·전기 등 면허가 필요한 공사는 <b>손님과 면허 파트너가 직접 계약·결제·A/S 책임</b>을 지도록 연결합니다.<br /><i style="font-size:12px;">무면허 상태에서 손님 돈을 받아 면허 업체에 하청을 주거나 서류만 대신 끊어 주면 무면허 도급·명의 대여 위험이 있습니다. 우리는 1차 점검(진단비)까지만 합니다. (법률 자문 아님·미확인, 확정 전 전문가 확인 필요)</i></p>
+          </div>
+        </div>
+
+        <div class="callout amber">
+          <div class="callout-head">⚖️ 코옵이 깨지지 않게 막는 5가지 약속</div>
+          <ul>
+            <li><b>1. 거래처 뒷거래 절대 금지:</b> 소개받은 부동산·건물주에게 몰래 명함 돌리거나 직거래하면 즉시 협업을 끊습니다.</li>
+            <li><b>2. A/S 책임 분명히 하기:</b> 파트너가 직접 계약해 시공한 일은 파트너 본인의 보험·A/S 책임임을 양쪽에 명확히 합니다.</li>
+            <li><b>3. 파트너 최소 기준 4가지:</b> ① 작업 전 가격 안내 ② 전후 사진 공유 ③ 누수 배상보험 가입 ④ 명확한 1년 A/S 기준.</li>
+            <li><b>4. 3명 합류 후 일감 배정·정산 틀:</b> 배정은 <i>① 기존 단골 담당자 → ② 가까운 기사 → ③ 이번 주 건수 적은 사람</i>, 정산은 <i>재료비·공용비 제외 후 직접 뛴 기사 몫(60~70%) + 팀 공동 몫(30~40%)</i> 예시.</li>
+            <li><b>5. 초반 현직 2명 보호:</b> <span class="tag tag-amber">회의 후 재작성</span> 초반 파트너 섭외·연결은 100% 현장 담당 1명만 맡습니다.</li>
+          </ul>
+        </div>
+
+        <div class="callout green">
+          <div class="callout-head">✅ 파트너 첫 연락 때 확인할 4가지</div>
+          <ul>
+            <li>□ 작업 전 가격을 먼저 안내하고, 작업 후 전후 사진 2~4장을 공유하는가?</li>
+            <li>□ 누수 배상보험에 가입돼 있고, 보증 기준(1년 A/S 등)이 명확한가?</li>
+            <li>□ 면허 공사는 손님과 직접 계약·결제·책임지는 방식에 동의하는가?</li>
+            <li>□ 서로 소개해 준 거래처에 몰래 명함 돌리지 않기(뒷거래 금지)에 동의하는가?</li>
+          </ul>
+        </div>
+
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>💬 주변 파트너(보일러·누수·입주청소·도배) 첫 인사 카톡 예시</span>
+            <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-partner-hello">복사</button>
+          </div>
+          <pre id="tpl-partner-hello">안녕하세요 사장님, 서대문구에서 수전·변기·트랩·해빙·원룸 빈 방 점검을 전담하는 [확정 상호]입니다.
+
+현장 다니다 보면 보일러 교체나 바닥 깨는 누수, 입주청소·도배를 믿고 맡길 곳을 손님들이 자주 물어보시는데,
+저희는 그 일들은 직접 하지 않고 믿을 만한 전문 팀에 그대로 연결해 드리려고 합니다.
+
+반대로 사장님 현장에서 잔손 많이 가는 수전·트랩·변기 부속·실리콘 일감이 나올 때 불러주시면,
+작업 후 10분 안에 전후 사진 보고서와 1년 보증 안내까지 깔끔하게 처리해 드려 사장님 체면도 살려드리겠습니다.
+
+서로 거래처는 절대 건드리지 않는 선에서 일감 주고받으며 편하게 도울 수 있을까요?
+근처 지나갈 때 인사 한번 드리겠습니다!</pre>
+        </div>
+      
+        <details class="fold">
+          <summary>📋 품목별 상세 작업 범위 &amp; 계절별 수요 참고 [가정치·참고용]</summary>
+          <div class="fold-body">
+            <ul>
+              <li><b>원룸 입주 생활 점검팩:</b> 보급형 수전 1개 또는 트랩 1개 교체 + 수압·배수 흐름 점검. 보일러 내부 부품·연통·가스는 손대지 않고 파트너에게 연결합니다.</li>
+              <li><b>빈 방 설비 묶음:</b> 퇴실~입주 사이 수전·변기 부속·트랩·실리콘 표준 교체 + 완료 후 10분 내 카톡 사진 보고서.</li>
+              <li><b>수도·배관 해빙:</b> 실내·보일러 밑 노출 배관 해빙 + 통수·물샘 눈 확인 + 응급 보온. 바닥을 파야 하면 전문 누수팀 연결, 땅속 본관 해빙이 어려우면 출장 진단비만 청구합니다.</li>
+              <li><b>수전·변기부속·트랩·실리콘:</b> 싱크대·세면대·샤워 수전, 양변기 물통 부속, 냄새 막는 트랩, 욕실 실리콘. 벽 타일을 깨는 매립 수전은 제외합니다.</li>
+              <li><b>계절 흐름 [가정치]:</b> 11~2월 해빙·동파·보온, 2~3월·8~9월 대학가 원룸 이사·빈 방 점검, 5~8월 트랩 악취·실리콘, 9~10월 겨울 대비 사전 점검.</li>
+            </ul>
+          </div>
+        </details>
+</section>
+
+      <!-- 4. BUDGET & PRICE -->
+      <section class="doc-section" id="budget">
+        <h2 class="sec-title">부록 D. 실행 순서 · 예상 비용 · 참고 단가표</h2>
+        <div class="callout blue">
+          <div class="callout-head">🎯 3단계 빠른 시작 순서 (행정 확인 때문에 멈추지 않기)</div>
+          <ul>
+            <li><b>Step A (돈 쓰기 전):</b> <span class="tag tag-amber">회의 후 재작성</span> ① 현장 담당 1명 확정 ② 애매한 9가지 작업 O/X 선 긋기 ③ AS 현장 명함은 미취급 품목 문의 때만, 브랜드명+연락처만 (확정)</li>
+            <li><b>Step B (첫 작업 전):</b> ④ 계속할지/접을지 기준(시험 기간·자체 문의 비율·손절선) 못 박기 ⑤ 누수 배상보험 가입 &amp; 기본 영수증 세팅 ⑥ 핵심 파트너 3곳 확보</li>
+            <li><b>Step C (홍보·합의):</b> ⑦ 독립 가게 이름 확정 &amp; 3곳(플레이스·당근·부동산 방문) 집중 ⑧ 초반 가벼운 합의서 3부 서명</li>
+          </ul>
+        </div>
+
+        <h3 class="sub-title">초반 들어가는 돈 &amp; 계속할지/접을지 기준 <span class="tag tag-blue">[참고용 가정치]</span></h3>
+        <div class="grid-2">
+          <div class="table-wrap" style="margin:0;">
+            <table style="min-width:0;">
+              <thead>
+                <tr><th>항목 (참고용)</th><th>참고 금액 [가정치]</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>필수 공구·기본 부속 (18V·해빙기 등)</td><td><b>150~240만 원</b></td></tr>
+                <tr><td>누수 배상보험 + 명함·인쇄물</td><td><b>약 60만 원</b></td></tr>
+                <tr><td>초반 3개월 홍보비 (당근·플레이스)</td><td><b>약 90만 원</b></td></tr>
+                <tr><td>세무·보험</td><td>초반엔 계좌 분리·기본 영수증만 챙기고, 세부 세무는 매출 후 확인</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bento-box" style="display:flex;flex-direction:column;justify-content:center;">
+            <h4>🚦 계속할지 / 접을지 3가지 질문 + 최소 선 3개</h4>
+            <ul>
+              <li><b>3질문:</b> ① 홍보로 문의가 오는가 ② 실제 일감으로 이어지는가 ③ 썼던 손님이 다시 부르는가</li>
+              <li><b>못 박을 3개:</b> ① 시험 기간(예: 90일) ② 대리점 밖에서 스스로 온 문의 비율 ③ 최대 감당 적자 한도(이 아래면 깔끔히 종료)</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-title">작업 품목별 표준 참고 단가표 <span class="tag tag-blue">[참고용 가정치]</span></h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>상태</th>
+                <th>작업 품목</th>
+                <th>참고 가격 범위</th>
+                <th>예상 재료비</th>
+                <th>현장 안내 포인트</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="tag tag-green">바로 진행</span></td>
+                <td><b>원룸 입주 생활 점검팩</b></td>
+                <td>9.9~14.9만 원</td>
+                <td>약 2.5만 원</td>
+                <td>보급형 수전 또는 트랩 1개 + 수압·배수 점검</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">바로 진행</span></td>
+                <td><b>빈 방 설비 묶음 점검</b></td>
+                <td>15~25만 원 / 실</td>
+                <td>약 4.5만 원</td>
+                <td>퇴실~입주 사이 수전·변기부속·트랩·실리콘 일괄 (다호실 할인)</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">바로 진행</span></td>
+                <td><b>수도·배관 해빙·보온</b></td>
+                <td>15~30만 원</td>
+                <td>약 1.5만 원</td>
+                <td>실내·보일러 밑 노출 배관 기준 (한파·야간 할증 별도)</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-green">바로 진행</span></td>
+                <td><b>수전·변기부속·트랩·실리콘</b></td>
+                <td>단품 8~15만 / 묶음 15~22만</td>
+                <td>약 3.5만 원</td>
+                <td>매립 수전·계단 3층+ 도기 통교체는 회의 결정 따름</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-amber">회의 결정</span></td>
+                <td><b>난방배관 세관 / 분배기 청소</b></td>
+                <td><i>(참고)</i> 15~25만 원</td>
+                <td><i>(참고)</i> 1.5~4.5만</td>
+                <td>초반 포함 여부 3인 결정 (본체 교체는 파트너 연계)</td>
+              </tr>
+              <tr>
+                <td><span class="tag tag-indigo">파트너 연계</span></td>
+                <td><b>보일러·매립누수·전기</b></td>
+                <td>파트너 직접 견적</td>
+                <td>-</td>
+                <td>정식 면허·전문 제휴팀으로 연결 (직접 계약)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 5. FIELD & REPORT -->
+      <section class="doc-section" id="field">
+        <h2 class="sec-title">부록 E. 현장 운영 · 오래된 집 보증 · 10분 보고서</h2>
+        <div class="callout red">
+          <div class="callout-head">⚠️ 오래된 집 최대 위험: '옆 낡은 배관' 연쇄 누수 방어</div>
+          20~30년 넘은 빌라는 수전 하나만 갈아도 진동·수압 변화로 <b>옆에 붙은 낡은 배관·밸브에서 물이 새는 일</b>이 많습니다.
+          <b>① 작업 전 옆 배관·녹·물때 넓게 사진 찍기 → ② 작업·결제 전 보증 범위 사전 카톡 동의 → ③ 작업 중 낡은 부품/새 부품 촬영 → ④ 끝난 뒤 휴지 물기 0 확인 &amp; 10분 내 카톡 보고서</b> 순서로 꼭 방어합니다.
+        </div>
+
+        <details class="fold">
+          <summary>✅ 글·광고·사진 올리기 전 10초 확인 &amp; 사진 가리기</summary>
+          <div class="fold-body">
+            <ul>
+              <li>□ <b>금지·보류 품목 없음:</b> 보일러·온수기·가스배관·연통·분배기 본체·220V 배선·2층+ 앵글, 보류 중인 세관·스마트 센서가 들어가지 않았는가?</li>
+              <li>□ <b>현직 2명 노출 0:</b> <span class="tag tag-amber">회의 후 재작성</span> 모든 글이 현장 담당 1명 기준이며 동료·대리점 언급이 없는가?</li>
+              <li>□ <b>이름·경력·약속 통일:</b> 제조사 이름이 없고, 경력은 "보일러 제조사 서비스 협력점 OO년" + 독립 설비 업체 고지, 약속은 "영업시간 내 2시간 내 연락, 일정 시 당일 출동"인가?</li>
+              <li>□ <b>개인정보 가림:</b> 고객 이름·전화번호·동호수·비번·택배 송장·사진 속 위치정보(EXIF)를 지웠는가?</li>
+              <li>□ <b>보험·보증:</b> 보험 가입 완료 상태이며, 보증 범위(시공 부위 1년, 옆 낡은 배관 제외)를 작업 전 설명하고 동의받았는가?</li>
+            </ul>
+            <p style="font-size:13px;margin-top:8px;"><b>사진 가리기 4단계:</b> ① 찍기 전 "전후 기록용으로 배관만 찍어도 될까요?" 허락받기 ② 찍을 때 고칠 곳만 가까이(가족사진·문패·택배 상자 제외) ③ 올리기 전 호수·관리사무소 스티커·위치정보(EXIF) 지우기 ④ 글에는 "서울 서대문구 ○○동"까지만 쓰기</p>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>🧑‍🤝‍🧑 2명 필요한 작업 기준표</summary>
+          <div class="fold-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>현장 상황</th><th>처리</th><th>이유</th></tr></thead>
+                <tbody>
+                  <tr><td>1명 혼자 가능한 기본 작업</td><td><b>✅ 혼자 진행</b></td><td>수전·변기부속·트랩·실리콘·노출배관·단독 해빙처럼 안전하고 남는 돈이 높은 일에 집중</td></tr>
+                  <tr><td>무거운 작업·2명 필요한 일</td><td><b>초반 거절·외주 중심</b></td><td>믿을 만한 품앗이 기사가 확실히 있을 때만 예외. 검증 안 된 일당 도우미는 파손·산재 위험으로 자제</td></tr>
+                  <tr><td>2층 이상 바깥벽 에어컨 앵글</td><td><b>무조건 거절·전문팀 연결</b></td><td>추락·낙하 사고 위험</td></tr>
+                  <tr><td>바닥·벽 깨는 큰 누수</td><td><b>진단만 하고 전문팀 연결</b></td><td>누수 탐지 장비·타일·미장 인력이 없음</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>🚗 서대문구 언덕·골목 주차 &amp; 출동 전 사진 확인 4가지</summary>
+          <div class="fold-body">
+            <ul>
+              <li><b>출동 전 카톡으로 꼭 받을 4가지:</b> ① 고장 부위 가까이 + 전체 사진 2장 ② 건물 앞 1시간 정차 가능 여부·공영주차장 ③ 층수·엘리베이터 유무 ④ 예상 가격·주차비·옆 낡은 배관 보증 제외 안내</li>
+              <li><b>15분 주차 규칙:</b> 서대문구 골목은 단속이 심하므로 장비만 내려놓고 바로 근처 공영주차장에 대는 편이 과태료(4만 원)보다 낫습니다.</li>
+              <li><b>차에 실을 기본 공구 묶음:</b> 가방 1~2개로 한 번에 계단을 오를 수 있게 정리(18V 충전공구, 수공구 가방, 소형 관통기, 겨울엔 해빙기, 보양천·물받이, 자주 쓰는 수전·트랩·변기 부속·실리콘, 바퀴 고임목, 접이식 대차).</li>
+              <li><b>2명 필요한 일 기준:</b> 초반엔 단짝 품앗이 기사가 있을 때만 받고, 검증 안 된 일당 도우미는 자제합니다.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>📄 손님 카톡 전송용 [작업 확인 및 보증 범위 안내서] 복붙 양식</summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>작업 전·후 카톡 안내 양식 (회신: "확인 및 동의")</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-warranty">복사</button>
+              </div>
+              <pre id="tpl-warranty">[작업 완료 확인 및 보증 범위 안내]
+— 직접 시공한 부위 1년 무상 A/S / 옆 낡은 배관 연쇄 누수 제외 —
+
+1. 작업 정보
+- 작업 일시: 2026년   월   일
+- 작업 내용: ______________________________________________
+- 실제 교체·수리한 부위: __________________________________
+- 담당자 / 연락처: [확정 상호] / [010-0000-0000]
+
+2. 1년 무상 A/S 범위
+- 저희가 직접 교체·시공한 부위와 부품에서 1년 안에 시공 실수나 부품 불량으로 물이 새거나 고장 나면 무상으로 다시 고쳐드립니다.
+- 단, 손님이 임의로 뜯어 고친 경우, 보온 미흡·전원 차단으로 인한 동파, 이물질 막힘, 소모품 자연 마모는 제외됩니다.
+
+3. 오래된 집 옆 배관 '연쇄 누수' 제외 안내 (꼭 읽어주세요)
+- 오래된 건물은 정상적으로 부품을 풀고 조이고 물을 틀어보는 과정에서, 작업 부위가 아닌 '옆에 붙어 있던 기존 낡은 배관, 기존 밸브, 벽 속 부속'의 낡은 부분에서 추가로 물이 샐 수 있습니다.
+- 저희 보증은 제1항에 적힌 '직접 교체·수리한 부위'에만 적용되며, 작업하지 않은 옆 기존 배관의 노후 누수와 이로 인한 바닥·아랫집 피해는 무상 A/S 및 배상에서 제외됩니다.
+- 추가 누수 수리가 필요하면 사진으로 보여드리고 동의하신 뒤 별도 견적으로 안내해 드립니다.
+
+4. 사진 확인 및 동의
+- 작업 전·후 사진과 물 새지 않는 상태를 확인했으며, 위 보증 범위에 동의합니다.
+확인자: ______________ (서명 또는 카톡 "확인 및 동의" 회신)</pre>
+            </div>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>📋 작업 후 10분 내 카톡 [전후 사진 보고서] 텍스트 양식 (현장 앱에서 자동 생성 가능)</summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>부동산 소장님·건물주 전송용 보고서 양식</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-report">복사</button>
+              </div>
+              <pre id="tpl-report">========================================
+📋 [확정 상호] 작업 완료 사진 보고서
+========================================
+■ 현장 정보
+- 의뢰처: [OO공인중개사 / OO건물주님]
+- 현장 위치: [서울 서대문구 OO동] (※ 동호수·개인정보 외부 공유 금지)
+- 작업 일시: [2026-00-00 00:00 ~ 00:00]
+- 담당 기사: [대표자명] ([누수 배상보험 가입 후 기재])
+
+■ 확인 내용 및 수리 내역
+1) 고장 원인: [예: 싱크대 밑 냉수 밸브 부식 및 수전 패킹 낡음]
+2) 조치 내역: [예: 정품 싱크대 수전 교체 + 밸브·호스 2줄 교체 + 물샘 테스트 완료]
+3) 안내 사항: [예: 겨울 외출 시 보일러 전원 끄지 마시고 외출 모드로 두세요]
+
+■ 작업 전·후 사진 (4장 첨부)
+- [사진 1] 작업 전 고장·기존 노후 부위
+- [사진 2] 낡은 부품 떼어낸 상태
+- [사진 3] 새 부품 교체 완료
+- [사진 4] 물 틀고 휴지로 닦아 물기 0 확인
+
+■ 금액 및 영수증
+- 총 금액: [000,000]원
+- 결제/증빙: [계좌이체 / 카드결제] · [증빙 방식: 과세유형 확인 후 기재]
+
+■ 1년 무상 A/S 및 보증 제외 안내 (사전 동의 완료)
+- 직접 교체·수리한 부위는 1년간 무상 A/S 해드립니다.
+- 단, 오래된 집 옆 기존 낡은 배관의 연쇄 누수, 미시공 부위, 동파·사용자 과실은 제외됩니다.
+========================================
+문의: [010-0000-0000] / 카톡 [@채널ID]
+※ 특정 제조사 공식센터가 아닌 독립 설비 업체입니다.</pre>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <!-- 6. SALES & MARKETING -->
+      <section class="doc-section" id="sales">
+        <h2 class="sec-title">부록 F. 가게 이름 · 홍보 · 부동산 영업</h2>
+        <div class="grid-3">
+          <div class="bento-box">
+            <h4>1. 믿음·기술형</h4>
+            <p>서대문 홈닥터랩<br />서대문 설비연구소<br />바른배관 설비</p>
+          </div>
+          <div class="bento-box">
+            <h4>2. 빠름·관리형</h4>
+            <p>온(ON)케어 서대문<br />서대문 퀵설비<br />서대문 백업설비</p>
+          </div>
+          <div class="bento-box" style="border-color:var(--primary-border);background:var(--primary-soft);">
+            <h4>3. 동네·생활설비형 (추천)</h4>
+            <p>서대문 집주치의<br />홍제·신촌 생활설비<br />서대문 수전·배관케어</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:150px;">창구</th>
+                <th>세팅 핵심 (초반 1단계 집중)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>네이버 플레이스</b></td>
+                <td>업종 <code>주택수리, 설비</code> (보일러·가스 제외) / 대표 사진 5장(작업모습·장비·전후비교·보고서 예시·가격표) / 보일러·가스·220V는 단독 메뉴 대신 파트너 연계로 안내</td>
+              </tr>
+              <tr>
+                <td><b>당근 비즈프로필</b></td>
+                <td>서대문구 반경 3km / 최저가 경쟁 대신 '전후 사진 보고서·1년 보증' 강조 / 소액 광고는 반응 좋은 전후 비교 소식 1~2개만 집중</td>
+              </tr>
+              <tr>
+                <td><b>부동산 직접 방문</b></td>
+                <td>"단골 기사 바꾸지 마시고, 바쁘실 때만 부르는 당일 출동 예비 파트너" 포지션으로 제안서 + 첫 출장 진단비 면제 쿠폰 배포</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="copy-card">
+          <div class="copy-card-head">
+            <span>📝 네이버 플레이스 소개글 복붙 양식</span>
+            <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-place">복사</button>
+          </div>
+          <pre id="tpl-place">[서대문구 당일 출동 · 사진 보고서 설비 파트너, (확정 상호)입니다]
+
+집 안 배관이 얼거나 물이 샐 때, 부르는 게 값인 불투명한 견적 때문에 망설이셨나요?
+[확정 상호]는 서비스 협력점 경력 엔지니어의 꼼꼼한 점검과 투명한 표준 가격으로
+서대문구(신촌·연희·창천·홍제·홍은·남가좌·북가좌) 주민과 건물주·부동산의 설비 고민을 해결합니다.
+
+✔ [확정 상호]의 4가지 약속
+1. 영업시간 내 2시간 내 연락, 일정 가능 시 당일 출동
+2. 작업 전 '표준 가격 사전 안내' — 손님 동의 없는 추가 비용 0원
+3. 작업 후 '10분 내 카톡 전후 사진 보고서' 발송 &amp; 누수 배상보험 가입(가입 후에만 표기)
+4. 직접 시공한 부위 '1년 무상 A/S' (오래된 옆 배관 제외 등 기준 미리 안내)
+
+✔ 초반 주요 작업 품목
+· 싱크대/세면대/샤워 수전 · 변기 부속 · 냄새 차단 트랩 · 욕실 실리콘
+· 눈에 보이는 배관 물샘 수리 · 수도/배관 해빙 · 원룸 빈 방 묶음 점검
+(※ 보일러·가스·매립 누수 공사는 정식 면허를 갖춘 제휴 전문 업체로 연결해 드립니다)
+
+■ 대표 경력: 보일러 제조사 서비스 협력점 [OO]년 · 온수온돌기능사 보유
+※ 본 업체는 특정 제조사 공식 서비스센터가 아닌 독립 설비 업체입니다.
+
+📞 간편 상담: 네이버 톡톡 / 카톡 [@채널ID]로 고장 난 곳 사진 1~2장만 보내주세요!</pre>
+        </div>
+
+        <div class="callout red">
+          <div class="callout-head">⚠️ 상호 확정 전 확인 4곳 &amp; 제조사 이름 금지</div>
+          <ul>
+            <li>① 특허청 상표 검색(kipris.or.kr) ② 네이버 지도·플레이스에서 서울권 겹치는 이름 빼기 ③ 인터넷등기소 ④ 카톡 채널·당근 ID 선점 여부</li>
+            <li>제조사 이름은 상호·플레이스명·광고 제목·인터넷 주소·카톡 ID 어디에도 쓰지 않습니다. 경력란에만 "보일러 제조사 서비스 협력점 OO년" + 독립 설비 업체 고지.</li>
+            <li><i>상표 침해 여부 판단은 미확인(법률 자문 아님). 확정 전 전문가 확인이 필요합니다.</i></li>
+          </ul>
+        </div>
+
+        <details class="fold">
+          <summary>🗣️ 부동산 방문 30초 인사 · 3일 뒤 카톡 · 거절 답변 6가지</summary>
+          <div class="fold-body">
+            <p style="font-size:13px;"><b>추천 방문 시간:</b> 평일 오전 10:30~11:30 또는 오후 2:00~4:00 (대외 제안서 출력물 + 명함 + 첫 출장 면제 쿠폰 지참)</p>
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>첫 인사 30초 멘트</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-realtor-hi">복사</button>
+              </div>
+              <pre id="tpl-realtor-hi">"소장님 안녕하세요, 서대문구에서 원룸·빌라 수전·변기·트랩·해빙 전문으로 뛰는 [확정 상호] 대표 [이름]입니다. 이미 오래 거래하시는 단골 기사님 계실 텐데 바꾸실 필요 전혀 없습니다. 다만 한파나 입주 날 급한데 단골 기사님이 다른 현장 가셔서 못 오실 때, 그때만 부르시는 '당일 출동 예비 파트너'로 명함 한 장만 꽂아두시라고 들렀습니다. 작업 끝나면 10분 안에 전후 사진 보고서를 카톡으로 드려서 집주인분께 그대로 전달만 하시면 됩니다. 첫 이용 출장 진단비 면제 쿠폰 1장 두고 가겠습니다!"</pre>
+            </div>
+            <ul style="font-size:13px;">
+              <li><b>"단골 기사 있어요"</b> → "그러실 줄 알고 왔습니다. 단골 기사님 바쁘실 때만 쓰는 예비 1순위로 저장해 두세요."</li>
+              <li><b>"수리할 거 없어요"</b> → "다행입니다! 급할 때 막막하시니까 서랍에 쿠폰 한 장만 넣어두세요."</li>
+              <li><b>"집주인이 알아서 불러요"</b> → "집주인분께 설명하기 번거로우실 때, 전후 사진 보고서랑 영수증 바로 드려서 보고가 10초 만에 끝납니다."</li>
+              <li><b>"보일러도 고치나요?"</b> → "저희는 현재 수전·트랩·변기·해빙에 집중하고 있고, 보일러·가스는 정식 면허를 가진 제휴 전문 업체로 바로 연결해 드립니다."</li>
+              <li><b>"출장비 무료라면서 바가지 씌우는 거 아니죠?"</b> → "표준 가격표를 인쇄해 왔고, 현장에서도 시작 전 사진 보며 가격 먼저 말씀드리고 동의 없으면 진행 안 합니다."</li>
+              <li><b>"세금계산서·카드 바로 되나요?"</b> → "결제·증빙 방식은 사업자 과세유형에 맞춰 확인한 뒤 안내해 드리겠습니다."</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>🪪 명함 시안 &amp; 당근 소식 글감 4주 예시 (클릭해 펼치기)</summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>명함 앞·뒷면 문구 시안</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-card">복사</button>
+              </div>
+              <pre id="tpl-card">[명함 앞면]
+  [확정 상호]                   서대문구 생활설비·긴급 백업
+  "단골 기사님 바쁠 때, 영업시간 내 2시간 내 연락·당일 출동"
+  ───────────────────────────────────────────────────────
+  대표 [이름]  |  보일러 제조사 서비스 협력점 [OO]년 · 온수온돌기능사
+  전화 [010-0000-0000]   카톡 [@채널ID]   [QR: 카톡 사진 접수]
+  ※ 특정 제조사 공식 서비스센터가 아닌 독립 설비 업체입니다.
+
+[명함 뒷면]
+  ■ 초반 주요 작업 (생활설비)
+  · 싱크대/세면대/샤워 수전 교체 · 변기 부속·배수 트랩·실리콘
+  · 노출 배관 물샘 수리 · 수도/배관 해빙 · 원룸 빈 방 묶음 점검
+  (※ 보일러·가스·매립 누수 공사는 정식 면허 제휴업체로 연결)
+  ✔ 작업 전 가격 먼저 안내  ✔ 10분 카톡 사진 보고서
+  ✔ 누수 배상보험 [가입 후 표기]  ✔ 시공 부위 1년 무상 A/S (옆 낡은 배관 제외)</pre>
+            </div>
+            <ul style="font-size:13px;">
+              <li><b>1주차 당근 글감:</b> ① 서대문구 수전·배관 바가지 안 쓰는 3가지 확인법 ② 신촌 원룸 입주 날 꼭 볼 수압·트랩·실리콘 3곳 ③ 변기 물통 물이 계속 흐를 때</li>
+              <li><b>2주차 당근 글감:</b> ① 싱크대 밑 물샘 30분 교체 사례 ② 하수구 냄새 락스로 안 사라지는 이유(트랩 교체) ③ 부동산·건물주 예비 백업 안내</li>
+              <li><b>3주차 당근 글감:</b> ① 겨울 수도 얼었을 때 끓는 물 붓지 마세요 ② 빈 방 이사 전후 설비 묶음 점검 ③ 시공 부위 1년 보증 범위 안내</li>
+              <li><b>4주차 당근 글감:</b> ① 이웃님 후기 &amp; 자주 묻는 질문 TOP 3 ② 10분 카톡 전후 사진 보고서 공개 ③ 출동 전 사진 2장 보내면 좋은 이유</li>
+            </ul>
+          </div>
+        </details>
+      
+        <details class="fold">
+          <summary>🥕 당근 광고 3종 &amp; 가격 흥정 방어 답변 3종 (보일러·세관·센서 제외)</summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>당근 광고 글 3종</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-dg-ads">복사</button>
+              </div>
+              <pre id="tpl-dg-ads">[광고 1: 신촌·연희·가좌 원룸 수전·트랩·변기]
+제목: 원룸 싱크대 물샘·수전 교체, 사진 2장이면 미리 견적 끝!
+내용: 신촌·연희·남가좌 원룸 입주 전후 수전·트랩·변기·실리콘 깔끔하게 고칩니다.
+작업 전 표준 가격 먼저 알려드리고, 끝나면 10분 내 카톡 사진 보고서 + 시공 부위 1년 무상 A/S!
+
+[광고 2: 겨울철 수도 해빙·보온재]
+제목: 수도 동파! 끓는 물 붓지 마시고 배관 안 깨지게 녹이세요
+내용: 서대문구 전 지역 수도·배관 전용 장비 안전 해빙 + 보온재 마감.
+[보험 가입 후 표기], 영업시간 내 2시간 내 연락·일정 되면 당일 출동합니다.
+
+[광고 3: 서대문구 건물주·부동산 예비 기사 백업]
+제목: 서대문구 건물주·부동산 소장님, 단골 기사님 바쁠 때만 불러보세요
+내용: 입주 코앞 급한 수전·트랩·변기·해빙, 영업시간 내 2시간 내 회신·일정 되면 당일 출동!
+작업 후 10분 카톡 사진 보고서 + 영수증/증빙 + 시공 부위 1년 무상 A/S로 집주인 보고가 10초 만에 끝납니다.</pre>
+            </div>
+            <ul>
+              <li><b>"다른 데는 5만 원이라는데요?"</b> → "저가 부속이나 A/S 없이 하는 곳은 더 쌀 수 있습니다. 저희는 정품 부속 + 전후 사진 보고서 + 시공 부위 1년 무상 A/S가 포함된 기준입니다. [보험 가입 후 '누수 배상보험' 추가]"</li>
+              <li><b>"와서 보고 안 하면 공짜죠?"</b> → "헛걸음을 줄이려고 방문 전 사진 2~3장으로 먼저 봐드립니다. 시공하시면 출장비는 따로 없고, 현장 점검만 요청하시면 기본 출장 진단비가 나옵니다."</li>
+              <li><b>"추가금 절대 없죠?"</b> → "사진 기준 표준 금액을 먼저 말씀드리고, 추가 수리가 필요하면 사진 보여드리고 동의하셔야만 진행합니다."</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>⭐ 후기 부탁 문구 &amp; 현장 담당 1명 주간 루틴 <span class="tag tag-amber">회의 후 재작성</span></summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>다음 날 오전 안부 + 후기 부탁 카톡</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-review-ask">복사</button>
+              </div>
+              <pre id="tpl-review-ask">안녕하세요, 어제 [수전 교체] 도와드린 [확정 상호] [이름]입니다 😊
+하루 써보시니 물 새거나 불편한 점은 없으실까요? 혹시 불편하시면 바로 말씀해 주세요(1년 무상 A/S).
+잘 쓰고 계시다면 짧은 후기 한 줄만 부탁드려도 될까요? 👉 [리뷰 링크]</pre>
+            </div>
+            <ul>
+              <li><b>리뷰 답글 예시:</b> "[서대문구 ○○동]에서 소중한 후기 감사합니다! 직접 시공한 부위는 1년간 무상 보증되니 궁금한 점은 언제든 카톡 주세요. [확정 상호] 드림"</li>
+              <li><b>주간 루틴:</b> 월·수·금 당근 소식·플레이스 소식 올리기 / 월·목 부동산 3~5곳 방문과 카톡 안부 / 매일 작업 후 10분 내 카톡 사진 보고서 / 일요일 밤 주간 문의·수주·재주문 점검</li>
+            </ul>
+          </div>
+        </details>
+</section>
+
+      <!-- 7. TEAM & AGREEMENT -->
+      <section class="doc-section" id="team">
+        <h2 class="sec-title">부록 G. 현직 보호 규칙 &amp; 3인 합의서 초안 <span class="tag tag-amber">회의 후 재작성</span></h2>
+        <div class="grid-2">
+          <div class="callout red" style="margin:0;">
+            <div class="callout-head">🔴 현직 2명 절대 금지 6가지 </div>
+            <ul>
+              <li>1. 대리점 보일러·수리 일 밖으로 빼돌리기 금지</li>
+              <li>2. 손님 연락처·주소·수리 기록 개인 폰에 옮기기 금지</li>
+              <li>3. 근무 중·회사 차·유니폼·회사 공구/부품 사용 금지</li>
+              <li>4. AS 현장에서 먼저 권하며 명함 건네기 금지 (고객이 대리점 미취급 품목을 먼저 물을 때만 예외)</li>
+              <li>5. 재직 중 소개비·수당 받기 &amp; 외부 계정 운영 금지</li>
+              <li>6. 동료 기사·경리·지인에게 준비 내용 말 새기 금지</li>
+            </ul>
+          </div>
+          <div class="callout green" style="margin:0;">
+            <div class="callout-head">🟢 퇴근 후 괜찮은 3가지 &amp; 초반 합의 4원칙</div>
+            <ul>
+              <li><b>퇴근 후 OK:</b> ① 개인 폰으로 공개 지도 상권 조사 ② 혼자 들어온 일 퇴근 후 전화 기술 조언</li>
+              <li><b>초반 합의 4원칙:</b> ① 현장 담당 1명 명의·책임 ② 번 돈에서 비용 뺀 뒤 1순위 현장 인건비 → 2순위 먼저 낸 돈 회수 ③ 현직 2명 비개입 ④ 접을 때 빚·추가 출자 없이 깔끔 종료</li>
+            </ul>
+          </div>
+        </div>
+
+        <details class="fold">
+          <summary>📜 3인 창업 준비 사전 합의서 초안 전문 (종이 3부 오프라인 서명용) — 제1·2·4조는 3명 현직 전제와 충돌 <span class="tag tag-amber">회의 후 재작성</span></summary>
+          <div class="fold-body">
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>사전 합의서 초안 (회사 PC·사내 메신저 보관 금지)</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-agreement">복사</button>
+              </div>
+              <pre id="tpl-agreement">창업 준비 및 단계적 합류에 관한 사전 합의서
+
+OOO(이하 "갑"), OOO(이하 "을"), OOO(이하 "병")은 서대문구 설비 서비스 사업(이하 "본 사업")을 함께 준비하기 위해, 초반 시험 운영과 나중 정식 합류 원칙을 다음과 같이 약속한다.
+
+제1조 (목적과 초반 운영 방식) [회의 후 재작성]
+1. 이 합의서는 "갑"이 현장 담당으로 먼저 해보는 초반 시험 운영에서 일감이 실제로 돌아가는지 확인한 뒤, 본격 확장할 때 3명이 함께 합류하는 기본 규칙을 정한다.
+2. 초반 시험 운영 동안 본 사업은 단독 명의·단독 책임으로 운영하며, 정식 합류 전 현직 2명은 이 사업의 임원, 직원 또는 대리인이 아니다.
+
+제2조 (역할과 꼭 지킬 규칙) [회의 후 재작성]
+1. "갑"은 초반 시험 운영의 홍보, 현장 시공, 돈 관리와 외부 거래를 도맡아 처리한다.
+2. "을"과 "병"은 현직 일을 성실히 하며, 퇴근 후·휴무일 개인 시간에만 대리점과 겹치지 않는 내부 준비에 참여한다.
+3. 세 사람 모두 현 직장의 비밀, 손님 연락처, 회사 물건(차·공구·부품·유니폼)을 이 사업에 절대 쓰지 않으며, 대리점 현장에서 먼저 명함을 건네거나 보일러 일을 수주하지 않는다. 고객이 대리점 미취급 품목을 먼저 물을 때만 브랜드명·연락처만 적힌 명함을 건넨다.
+
+제3조 (돈 정산 순서)
+1. 초반 시험에 들어간 초기 비용(공구·보험·홍보비 등 실제 들어간 돈)은 별도 표로 적어 두고, 나중에 돌려받는 돈으로 기록한다.
+2. 매달 남는 돈(매출 - 재료비·외주비·운영비·세금·보험)은 아래 순서대로 나눈다.
+   - 1순위: "갑"의 현장 인건비 (월 금 [     ]만 원)
+   - 2순위: 처음 들어간 초기 비용 원금 갚기 및 꼭 필요한 공구 보충
+   - 3순위: 다음 단계 준비금
+
+제4조 (현직 중 돈 주고받기 금지) [회의 후 재작성]
+1. "을"과 "병"은 현직으로 일하는 동안 이 사업에서 월급, 소개비(3.3% 포함) 등 어떤 현금도 받지 않는다.
+
+제5조 (시험 기간과 계속할지/접을지 기준)
+1. 초반 시험 기간은 시작일로부터 [   ]일(예: 90일)로 정하며, 3명이 미리 합의한 기준(문의·수주·재주문과 최소 기준 충족)에 맞으면 다음 단계 합류를 논의한다.
+2. 접기로(중단) 결정되면 3명 모두 돈을 더 낼 의무가 없으며, 서로 빚이나 청구할 돈 없이 끝낸다.
+3. 서명일로부터 [   ]개월 안에 합류가 이뤄지지 않으면 이 합의서의 합류 약속은 자동 종료된다.
+
+제6조 (정식 합류 시 지분 정하기)
+1. 본격 합류를 결정하면 그때 초기 위험을 먼저 진 몫, 실제로 내는 돈, 보유 자격증, 일하는 비중에 맞춰 3명이 대화로 지분과 중도 이탈 조건을 정식 계약서로 확정한다.
+
+제7조 (규칙 어김 및 전 직장 문제 책임)
+1. 회사 고객 연락처 유출, 보일러 빼돌리기, 비밀 누설 등 큰 잘못으로 나가는 경우 합류 권리는 모두 없어진다.
+2. 각자의 전·현 직장과 생긴 민·형사 문제와 비용은 본인 혼자 책임지며, 다른 두 사람이나 본 사업에 넘기지 않는다.
+
+제8조 (가게 이름·계정·고객 목록 주인)
+가게 이름, 네이버·당근 계정, 작업 기준서, 손님 연락처 목록은 합류 전까지 명의자 몫으로, 합류 후에는 공동 사업체 몫으로 둔다. 이 합의서 내용은 밖으로 알리지 않는다.
+
+2026년    월    일
+- (갑) ________________ (인)
+- (을) ________________ (인)
+- (병) ________________ (인)</pre>
+            </div>
+          </div>
+        </details>
+      
+        <details class="fold">
+          <summary>🗓️ 첫 회의 뒤 2주 할 일 표 <span class="tag tag-amber">회의 후 재작성</span></summary>
+          <div class="fold-body">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>담당</th><th>할 일</th><th>기한</th></tr></thead>
+                <tbody>
+                  <tr><td>3명 함께</td><td>현장 담당 1명 확정 &amp; 애매한 작업 9가지 O/X 확정</td><td>3일 안</td></tr>
+                  <tr><td>현장 담당 1명</td><td>누수 배상보험 가입 알아보기 &amp; 기본 결제·영수증 세팅</td><td>7일 안</td></tr>
+                  <tr><td>현장 담당 1명</td><td>가게 이름 중복 확인(상표·지도·등기소·ID) 후 플레이스·당근 준비</td><td>7일 안</td></tr>
+                  <tr><td>3명 함께</td><td>초반 가벼운 합의서 종이 3부 출력해 서명·각자 보관</td><td>7일 안</td></tr>
+                  <tr><td>현장 담당 1명</td><td>매립 누수 등 전문팀 1~2곳 연락해 약속 잡기 (보일러 연계는 회의 안건)</td><td>10일 안</td></tr>
+                  <tr><td>현장 담당 1명</td><td>플레이스·당근 열고 부동산 방문 시작 (보험 가입 뒤)</td><td>14일 안</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:12.5px;color:var(--text-sub);">회의 기록칸(보험사·출장비·전문팀·상호 후보 3개·야간 가능 시간·접을 기준 3개)은 앱 기능으로 추가할 예정입니다.</p>
+          </div>
+        </details>
+</section>
+
+      <!-- 8. LATER STAGE -->
+      <section class="doc-section" id="later">
+        <h2 class="sec-title">부록 H. 나중에 확장할 때 챙길 것 (2단계 참고용)</h2>
+        <p style="font-size:13.5px;color:var(--text-sub);margin-top:0;">
+          아래 항목은 초반 실행을 막지 않도록 모두 <b>매출이 확인되고 3명이 본격 합류할 때</b> 꺼내 보는 참고 자료로 모았습니다.
+        </p>
+
+        <details class="fold">
+          <summary>🧾 ① 기존 사업자 세무·계좌 정리 &amp; 2단계 예상 자금 참고표 [가정치]</summary>
+          <div class="fold-body">
+            <ul style="font-size:13px;">
+              <li><b>세무·계좌 정리(미확인 — 세무사에게 서면 확인 필요):</b> ① 현직 정산 계좌와 완전 분리 ② 기존 소득과 합산돼 늘어나는 종소세·건보료 차액 정산 ③ 일반/간이과세(세금계산서 여부)·부가세·현금영수증 의무 발행 확인</li>
+              <li><b>2단계 확장 시 예상 자금 참고표 [가정치]:</b> 작은 사무실·창고(650~1,150만) + 법정 필수 장비 4종(150만) + 합류자 2명 공구(400만) + 면허·법인·여유돈(600만) = <b>합계 약 1,800~2,300만 원</b> (계속하기로 한 뒤 확정)</li>
+            </ul>
+          </div>
+        </details>
+
+
+        <details class="fold">
+          <summary>📡 ② 스마트 누수·동파 센서(IoT) &amp; 면책 약관 초안 (2단계 시범용)</summary>
+          <div class="fold-body">
+            <p style="font-size:13px;">220V 배선 변경 없이 무선·건전지·기존 콘센트 꽂이형(KC 인증)만 사용하고, 보일러 전원 강제 차단 기능은 넣지 않습니다. 초반 설비 단골 건물주가 쌓인 뒤 1동 무료 시범부터 시작합니다.</p>
+            <div class="copy-card">
+              <div class="copy-card-head">
+                <span>스마트 센서 유의사항·면책 문구 초안 (고의·중과실 제외 반영)</span>
+                <button type="button" class="btn btn-sm btn-soft" data-copy-target="tpl-iot">복사</button>
+              </div>
+              <pre id="tpl-iot">[스마트 누수·동파 감지 센서 유의사항 및 면책 안내]
+
+제1조 (보조 알림 장치임)
+본 센서와 알림 서비스는 물샘이나 동파 위험을 미리 알려주는 '보조 알림 수단'이며, 동파·누수·재산 피해를 100% 막아주거나 보장하는 안전장치가 아닙니다.
+
+제2조 (설치 방식 안내)
+본 설치는 220V 전기선 배선 변경 없이 무선·건전지·기존 콘센트 꽂이형 제품만 단순 설치하며, 보일러 전원을 강제로 끄는 기능은 포함하지 않습니다.
+
+제3조 (책임지지 않는 경우)
+통신사·와이파이 장애, 건물 정전·차단기 내려감, 건전지 미교체, 세입자·주인의 임의 차단·훼손, 센서 미설치 구역 배관 파열, 천재지변·출동 전 이미 진행된 피해에 대해서는 책임을 지지 않습니다.
+
+제4조 (손해배상 범위 — 고의·중대한 과실 제외)
+회사의 고의 또는 중대한 과실로 손해가 발생한 경우는 관련 법령에 따라 책임집니다. 다만 회사의 경미한 실수로 손해가 발생한 경우 배상 책임은 고객이 실제로 낸 설치비(또는 사고 당월 이용료) 범위 안으로 제한되며, 인테리어·가구·아랫집 피해·임대 손실 등 2차 손해는 배상 대상에서 제외됩니다.
+
+제5조 (단순 재방문 출장비)
+설치 후 와이파이 변경, 앱 재연결, 건전지 교체 등 기기 불량이 아닌 사유로 방문 요청 시 유상 출장비(3~5만 원)가 청구됩니다.
+
+위 내용을 작업·결제 전에 충분히 설명 듣고 이해했으며 이에 동의합니다.
+동의자: __________________ (서명 또는 카톡 "확인 및 동의" 회신) / 날짜: 2026.   .   .</pre>
+            </div>
+          </div>
+        </details>
+
+        <details class="fold">
+          <summary>🚀 ③ 2단계 온라인 확장 채널 (쓰레드·인스타·블로그 &amp; 5인+ 협동조합)</summary>
+          <div class="fold-body">
+            <ul style="font-size:13px;">
+              <li><b>2단계 확장 시점:</b> 플레이스·당근·부동산 3곳만으로 일감이 안정된 뒤, 현장 사진 소스를 쓰레드·인스타 릴스·네이버 블로그로 재활용해 B2B 신뢰를 키웁니다.</li>
+              <li><b>5명 이상 확장 시 선택:</b> 핵심 3명 + 단짝 품앗이 기사들이 합류해 5명 이상이 되면 공동 자재 구매(원가 절감)·공동 홍보를 위한 공동 법인 또는 정식 협동조합 전환을 검토합니다.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+      <!-- CHANGELOG -->
+      <section class="doc-section" id="changelog">
+        <h2 class="sec-title">변경 기록</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>날짜</th><th>바뀐 것</th></tr></thead>
+            <tbody>
+              <tr><td>2026-12-13</td><td>결정 회의용 가이드라인으로 재구성: 0장(한눈에 보기)·1장(확정)·2장(3인 결정 17개)·3장(미확인 5개)·4장(계속/접기) 신설, 기존 1~8장은 부록 A~H로 이동. 기본 시나리오를 "3명 모두 현직 유지"로 변경.</td></tr>
+              <tr><td>2026-12-13</td><td>명함 원칙을 확정 원칙(고객이 먼저 물을 때만)으로 복원, 보험·세금계산서 문구를 확인 후 표기로 변경, 상호 기본값을 [확정 상호]로 변경, 보일러 진출·면허 박스 삭제.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var toastTimer = null;
+      function showToast(msg) {
+        var el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2000);
+      }
+
+      document.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-copy-target]");
+        if (!btn) return;
+        var target = document.getElementById(btn.getAttribute("data-copy-target"));
+        if (!target) return;
+        var text = target.textContent;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            showToast("양식을 복사했습니다!");
+          }).catch(function () {
+            showToast("복사에 실패했습니다.");
+          });
+        } else {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showToast("양식을 복사했습니다!");
+        }
+      });
+
+      var searchInput = document.getElementById("doc-search");
+      if (searchInput) {
+        searchInput.addEventListener("input", function () {
+          var q = searchInput.value.trim().toLowerCase();
+          var sections = document.querySelectorAll(".docs-main .doc-section");
+          for (var i = 0; i < sections.length; i++) {
+            var sec = sections[i];
+            if (!q) {
+              sec.classList.remove("hidden-by-search");
+            } else {
+              var hit = sec.textContent.toLowerCase().indexOf(q) !== -1;
+              sec.classList.toggle("hidden-by-search", !hit);
+            }
+          }
+        });
+      }
+
+      var printBtn = document.getElementById("btn-print-doc");
+      if (printBtn) {
+        printBtn.addEventListener("click", function () { window.print(); });
+      }
+    })();
+  </script>
+</body>
+</html>
